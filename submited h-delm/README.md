@@ -22,8 +22,8 @@ provides scripts to reproduce tables and figures.
 
 ## Contents
 
-- `figures/png`, `figures/pdf`, `figures/svg`: 11 scientific figures in each
-  requested format.
+- Figures are generated on demand by the scripts and are not included in this
+  package.
 - `tables`: architecture, experiment configuration, CBF, ATT, overall, and
   statistical CSV tables.
 - `results`: final metrics, comparison, predictions, audit, statistical

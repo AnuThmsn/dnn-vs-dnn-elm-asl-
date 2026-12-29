@@ -1,0 +1,21 @@
+ATT OPTIMIZATION 4-PLD EXPERIMENTS
+Started: Tue Nov  3 09:57:44 2026
+
+Device: cuda
+Torch: 2.5.1+cu121
+Seeds mode: pilot
+Experiment(s): A2
+[OK] Submitted H-DELM folder verified unchanged.
+WARNING: B0 not run ? interval improvement% will not be computed for non-B0 experiments.
+
+======================================================================
+EXPERIMENT A2 ? ATT-Weighted MSE
+======================================================================
+
+  [A2] Seed 42
+  Generating training data N=1,000,000 seed=42 stratified=False...
+  Generating validation data N=100,000 seed=1042...
+  Generating/loading test dataset (30k fixed)...
+  A2 s42: ATT RMSE=0.3278s
+
+  [A2] Seed 123
